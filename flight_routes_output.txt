@@ -1,0 +1,528 @@
+
+================================================================================
+CIRRUS SR22T FLIGHT ROUTES FROM KFWQ - Fort Madison Municipal Airport
+================================================================================
+
+Aircraft: Cirrus SR22T
+Cruise Speed: 185 knots
+Max Flight Time: 90 minutes
+Found 13 destinations within range
+
++--------+----------------------+------------+---------------+----------+---------------+
+| Code   | Destination          | Distance   | Flight Time   | Dining   | Attractions   |
++========+======================+============+===============+==========+===============+
+| KC75   | Burlington, IA       | 11.8 nm    | 4 min         | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KUIN   | Quincy, IL           | 43.5 nm    | 14 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KOTM   | Ottumwa, IA          | 57.5 nm    | 19 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KPIA   | Peoria, IL           | 74.4 nm    | 24 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KCID   | Cedar Rapids, IA     | 75.6 nm    | 25 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KSPI   | Springfield, IL      | 90.1 nm    | 29 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KOXV   | Knoxville, IA        | 89.7 nm    | 29 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KDBQ   | Dubuque, IA          | 108.3 nm   | 35 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KDSM   | Des Moines, IA       | 118.0 nm   | 38 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KIKV   | Ankeny, IA           | 118.6 nm   | 38 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KALO   | Waterloo, IA         | 123.7 nm   | 40 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KCMI   | Champaign/Urbana, IL | 144.4 nm   | 47 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+| KMCW   | Mason City, IA       | 174.7 nm   | 57 min        | ✓        | ✓             |
++--------+----------------------+------------+---------------+----------+---------------+
+
+================================================================================
+TOP 5 RECOMMENDED DESTINATIONS
+(Prioritizing restaurants and attractions)
+================================================================================
+
+--- RECOMMENDATION #1 ---
+
+================================================================================
+KC75 - Burlington Municipal Airport
+================================================================================
+Location: Burlington, IA
+Distance: 11.8 nautical miles
+Estimated Flight Time: 4 minutes
+FBO: Southeast Iowa Regional Airport Authority
+Runway: 12/30 - 6,000 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Big Muddy's on the riverfront
+   • The Drake Restaurant
+   • Martini's Grille
+
+🎯 ATTRACTIONS:
+   • Snake Alley (crookedest street)
+   • Pzazz! Entertainment Complex
+   • Mississippi River waterfront
+   • Historic downtown architecture
+
+📝 NOTES:
+   Very close! Historic river town, Snake Alley is unique
+
+================================================================================
+
+
+--- RECOMMENDATION #2 ---
+
+================================================================================
+KUIN - Quincy Regional Airport
+================================================================================
+Location: Quincy, IL
+Distance: 43.5 nautical miles
+Estimated Flight Time: 14 minutes
+FBO: Quincy Flying Service
+Runway: 4/22 - 7,099 ft
+
+🍽️  RESTAURANTS & DINING:
+   • The Patio (on-field)
+   • Tiramisu (downtown)
+   • The Abbey Bar & Grill
+
+🎯 ATTRACTIONS:
+   • Historic Downtown Quincy
+   • Villa Kathrine (Moroccan castle)
+   • Quincy Museum
+   • Mississippi River views
+
+📝 NOTES:
+   Very close! The Patio has great food and river views
+
+================================================================================
+
+
+--- RECOMMENDATION #3 ---
+
+================================================================================
+KOTM - Ottumwa Regional Airport
+================================================================================
+Location: Ottumwa, IA
+Distance: 57.5 nautical miles
+Estimated Flight Time: 19 minutes
+FBO: Antique Airfield
+Runway: 4/22 - 6,501 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Canteen Lunch in the Alley (famous loose meat)
+   • Flippin Cow Creamery
+   • Whiskey River Bar & Grill
+
+🎯 ATTRACTIONS:
+   • American Gothic House (nearby Eldon)
+   • Airpower Museum
+   • Bridge View Center
+   • Birthplace of Radar O'Reilly (M*A*S*H)
+
+📝 NOTES:
+   Close by! Famous Canteen loose meat sandwiches, American Gothic House
+
+================================================================================
+
+
+--- RECOMMENDATION #4 ---
+
+================================================================================
+KPIA - General Downing - Peoria International Airport
+================================================================================
+Location: Peoria, IL
+Distance: 74.4 nautical miles
+Estimated Flight Time: 24 minutes
+FBO: CSI Aviation
+Runway: 13/31 - 10,104 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Ulrich's Rebellion Room
+   • Kelleher's Irish Pub
+   • Alexander's Steakhouse
+
+🎯 ATTRACTIONS:
+   • Caterpillar Visitors Center
+   • Peoria Riverfront Museum
+   • Wildlife Prairie Park
+   • Historic Warehouse District
+
+📝 NOTES:
+   Home of Caterpillar, good BBQ scene
+
+================================================================================
+
+
+--- RECOMMENDATION #5 ---
+
+================================================================================
+KCID - The Eastern Iowa Airport
+================================================================================
+Location: Cedar Rapids, IA
+Distance: 75.6 nautical miles
+Estimated Flight Time: 25 minutes
+FBO: Signature Flight Support
+Runway: 9/27 - 6,999 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Red's Barrelhouse (on-field)
+   • Czech Village restaurants (5 min drive)
+   • NewBo District dining (10 min drive)
+
+🎯 ATTRACTIONS:
+   • National Czech & Slovak Museum
+   • Brucemore Mansion
+   • Cedar Rapids Museum of Art
+   • NewBo City Market
+
+📝 NOTES:
+   Great restaurant scene, courtesy car usually available
+
+================================================================================
+
+
+================================================================================
+ALL DESTINATIONS - DETAILED VIEW
+================================================================================
+
+================================================================================
+KC75 - Burlington Municipal Airport
+================================================================================
+Location: Burlington, IA
+Distance: 11.8 nautical miles
+Estimated Flight Time: 4 minutes
+FBO: Southeast Iowa Regional Airport Authority
+Runway: 12/30 - 6,000 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Big Muddy's on the riverfront
+   • The Drake Restaurant
+   • Martini's Grille
+
+🎯 ATTRACTIONS:
+   • Snake Alley (crookedest street)
+   • Pzazz! Entertainment Complex
+   • Mississippi River waterfront
+   • Historic downtown architecture
+
+📝 NOTES:
+   Very close! Historic river town, Snake Alley is unique
+
+================================================================================
+
+
+================================================================================
+KUIN - Quincy Regional Airport
+================================================================================
+Location: Quincy, IL
+Distance: 43.5 nautical miles
+Estimated Flight Time: 14 minutes
+FBO: Quincy Flying Service
+Runway: 4/22 - 7,099 ft
+
+🍽️  RESTAURANTS & DINING:
+   • The Patio (on-field)
+   • Tiramisu (downtown)
+   • The Abbey Bar & Grill
+
+🎯 ATTRACTIONS:
+   • Historic Downtown Quincy
+   • Villa Kathrine (Moroccan castle)
+   • Quincy Museum
+   • Mississippi River views
+
+📝 NOTES:
+   Very close! The Patio has great food and river views
+
+================================================================================
+
+
+================================================================================
+KOTM - Ottumwa Regional Airport
+================================================================================
+Location: Ottumwa, IA
+Distance: 57.5 nautical miles
+Estimated Flight Time: 19 minutes
+FBO: Antique Airfield
+Runway: 4/22 - 6,501 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Canteen Lunch in the Alley (famous loose meat)
+   • Flippin Cow Creamery
+   • Whiskey River Bar & Grill
+
+🎯 ATTRACTIONS:
+   • American Gothic House (nearby Eldon)
+   • Airpower Museum
+   • Bridge View Center
+   • Birthplace of Radar O'Reilly (M*A*S*H)
+
+📝 NOTES:
+   Close by! Famous Canteen loose meat sandwiches, American Gothic House
+
+================================================================================
+
+
+================================================================================
+KPIA - General Downing - Peoria International Airport
+================================================================================
+Location: Peoria, IL
+Distance: 74.4 nautical miles
+Estimated Flight Time: 24 minutes
+FBO: CSI Aviation
+Runway: 13/31 - 10,104 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Ulrich's Rebellion Room
+   • Kelleher's Irish Pub
+   • Alexander's Steakhouse
+
+🎯 ATTRACTIONS:
+   • Caterpillar Visitors Center
+   • Peoria Riverfront Museum
+   • Wildlife Prairie Park
+   • Historic Warehouse District
+
+📝 NOTES:
+   Home of Caterpillar, good BBQ scene
+
+================================================================================
+
+
+================================================================================
+KCID - The Eastern Iowa Airport
+================================================================================
+Location: Cedar Rapids, IA
+Distance: 75.6 nautical miles
+Estimated Flight Time: 25 minutes
+FBO: Signature Flight Support
+Runway: 9/27 - 6,999 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Red's Barrelhouse (on-field)
+   • Czech Village restaurants (5 min drive)
+   • NewBo District dining (10 min drive)
+
+🎯 ATTRACTIONS:
+   • National Czech & Slovak Museum
+   • Brucemore Mansion
+   • Cedar Rapids Museum of Art
+   • NewBo City Market
+
+📝 NOTES:
+   Great restaurant scene, courtesy car usually available
+
+================================================================================
+
+
+================================================================================
+KSPI - Abraham Lincoln Capital Airport
+================================================================================
+Location: Springfield, IL
+Distance: 90.1 nautical miles
+Estimated Flight Time: 29 minutes
+FBO: Capital City Jet Center
+Runway: 4/22 - 8,000 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Incredibly Delicious (downtown)
+   • Cozy Dog Drive In (home of corn dog)
+   • D'Arcy's Pint (horseshoe sandwich)
+
+🎯 ATTRACTIONS:
+   • Abraham Lincoln Presidential Library
+   • Lincoln Home National Historic Site
+   • Illinois State Capitol
+   • Route 66 attractions
+
+📝 NOTES:
+   Lincoln history capital, try the famous horseshoe sandwich
+
+================================================================================
+
+
+================================================================================
+KOXV - Knoxville Municipal Airport
+================================================================================
+Location: Knoxville, IA
+Distance: 89.7 nautical miles
+Estimated Flight Time: 29 minutes
+FBO: Knoxville Aero Service
+Runway: 14/32 - 4,000 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Café on the Square
+   • Cellar Peanut Pub
+   • Yer Grandma's Kitchen
+
+🎯 ATTRACTIONS:
+   • Knoxville Raceway (Sprint Car Capital)
+   • National Sprint Car Hall of Fame
+   • Marion County Veterans Memorial
+   • Lake Red Rock (nearby)
+
+📝 NOTES:
+   Sprint car racing capital! Great if there's a race on Saturday
+
+================================================================================
+
+
+================================================================================
+KDBQ - Dubuque Regional Airport
+================================================================================
+Location: Dubuque, IA
+Distance: 108.3 nautical miles
+Estimated Flight Time: 35 minutes
+FBO: Dubuque Jet Center
+Runway: 13/31 - 6,498 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Caroline's Restaurant (on-field)
+   • Port of Dubuque restaurants
+   • Historic downtown dining
+
+🎯 ATTRACTIONS:
+   • National Mississippi River Museum
+   • Fenelon Place Elevator (shortest steepest railway)
+   • Crystal Lake Cave
+   • Historic Cable Car Square
+
+📝 NOTES:
+   Beautiful river town, Caroline's has excellent food!
+
+================================================================================
+
+
+================================================================================
+KDSM - Des Moines International Airport
+================================================================================
+Location: Des Moines, IA
+Distance: 118.0 nautical miles
+Estimated Flight Time: 38 minutes
+FBO: Signature Flight Support / Des Moines Jet Center
+Runway: 13/31 - 9,003 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Waveland Cafe (near airport)
+   • Court Avenue District (downtown)
+   • East Village restaurants
+
+🎯 ATTRACTIONS:
+   • Iowa State Capitol
+   • Pappajohn Sculpture Park
+   • Des Moines Art Center
+   • Principal Riverwalk
+
+📝 NOTES:
+   State capital, excellent dining downtown
+
+================================================================================
+
+
+================================================================================
+KIKV - Ankeny Regional Airport
+================================================================================
+Location: Ankeny, IA
+Distance: 118.6 nautical miles
+Estimated Flight Time: 38 minutes
+FBO: Ankeny Aviation
+Runway: 18/36 - 5,500 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Firetrucker Brewery
+   • The Iowa Taproom
+   • Brick Street Market
+   • Fong's Pizza
+
+🎯 ATTRACTIONS:
+   • High Trestle Trail Bridge
+   • Des Moines metro access
+   • Uptown Ankeny shopping
+   • Several breweries
+
+📝 NOTES:
+   Quieter alternative to KDSM, great local food scene
+
+================================================================================
+
+
+================================================================================
+KALO - Waterloo Regional Airport
+================================================================================
+Location: Waterloo, IA
+Distance: 123.7 nautical miles
+Estimated Flight Time: 40 minutes
+FBO: Waterloo Aviation
+Runway: 6/24 - 8,401 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Galleria de Paco
+   • Montage
+   • The Pump Haus
+
+🎯 ATTRACTIONS:
+   • John Deere Tractor & Engine Museum
+   • Grout Museum District
+   • Bluedorn Science Imaginarium
+   • Cedar Valley Lakes
+
+📝 NOTES:
+   John Deere headquarters, good museums
+
+================================================================================
+
+
+================================================================================
+KCMI - University of Illinois - Willard Airport
+================================================================================
+Location: Champaign/Urbana, IL
+Distance: 144.4 nautical miles
+Estimated Flight Time: 47 minutes
+FBO: Flightstar
+Runway: 14R/32L - 8,000 ft
+
+🍽️  RESTAURANTS & DINING:
+   • Black Dog BBQ
+   • Bunny's Tavern
+   • Jupiter's Pizzeria
+   • Downtown Champaign dining
+
+🎯 ATTRACTIONS:
+   • University of Illinois campus
+   • Krannert Art Museum
+   • Japan House and Gardens
+   • Curtis Orchard & Pumpkin Patch
+
+📝 NOTES:
+   College town energy, great food scene
+
+================================================================================
+
+
+================================================================================
+KMCW - Mason City Municipal Airport
+================================================================================
+Location: Mason City, IA
+Distance: 174.7 nautical miles
+Estimated Flight Time: 57 minutes
+FBO: Mason City Aviation
+Runway: 12/30 - 6,501 ft
+
+🍽️  RESTAURANTS & DINING:
+   • The Historic Park Inn (Frank Lloyd Wright)
+   • The Quarry (downtown)
+   • Cabin Coffee House
+
+🎯 ATTRACTIONS:
+   • Historic Park Inn (only Frank Lloyd Wright hotel)
+   • Music Man Square
+   • Clear Lake (nearby)
+   • Surf Ballroom (Buddy Holly last concert)
+
+📝 NOTES:
+   Aviation history (Buddy Holly crash site), Frank Lloyd Wright hotel
+
+================================================================================
+
